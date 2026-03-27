@@ -43,8 +43,8 @@ export default function Navbar() {
             <a href="#about" className="hover:text-teal-600">
               About
             </a>
-            <a href="#reviews" className="hover:text-teal-600">
-              Reviews
+            <a href="#why" className="hover:text-teal-600">
+              Why Us
             </a>
             <a href="#contact" className="hover:text-teal-600">
               Contact
@@ -109,7 +109,7 @@ export default function Navbar() {
             <div className="flex flex-col gap-6 px-6 py-8 text-lg">
               <a href="#services">Services</a>
               <a href="#about">About</a>
-              <a href="#reviews">Reviews</a>
+              <a href="#why">Why Us</a>
               <a href="#contact">Contact</a>
             </div>
 

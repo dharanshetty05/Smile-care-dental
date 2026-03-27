@@ -37,7 +37,9 @@ export default function Home() {
       <Objections />
  
       {/* 6 — Social proof */}
-      <Testimonials />
+      <section id="faq">
+        <Testimonials />
+      </section>
  
       {/* 7 — Urgency */}
       <Urgency />
