@@ -6,7 +6,7 @@ import { MessageCircle } from "lucide-react"; // install lucide-react if not yet
 export default function FloatingWhatsapp() {
   return (
     <motion.a
-      href="https://wa.me/917795116095?text=Hi! I'd like to know more about The Spice Table."
+      href="https://wa.me/919999999999?text=Hi! I'd like to know more about The Spice Table."
       target="_blank"
       className="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg z-50 flex items-center justify-center"
       initial={{ opacity: 0, scale: 0.8 }}
